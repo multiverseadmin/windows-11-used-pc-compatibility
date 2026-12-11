@@ -1,0 +1,6670 @@
+{
+ "title": "Which used business PCs can run Windows 11? We checked 235 models",
+ "url": "https://pcmultiverse.com/pc/windows-11-used-pc-study/",
+ "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit PC Multiverse with a link to https://pcmultiverse.com/pc/windows-11-used-pc-study/",
+ "lists_checked": "2026-11-18T09:00:00Z",
+ "summary": {
+  "n": 235,
+  "tot": {
+   "all": 159,
+   "some": 30,
+   "none": 46
+  },
+  "pct": {
+   "all": 68,
+   "some": 13,
+   "none": 20
+  },
+  "chips": {
+   "total": 111,
+   "ok": 81
+  }
+ },
+ "models": [
+  {
+   "brand": "Microsoft",
+   "name": "Surface Pro 4",
+   "type": "Tablet",
+   "year": 2015,
+   "v": "none",
+   "slug": "microsoft-surface-pro-4",
+   "cpus": [
+    {
+     "name": "Core m3-6Y30",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6650U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude E5470",
+   "type": "Laptop",
+   "year": 2016,
+   "v": "none",
+   "slug": "dell-latitude-e5470",
+   "cpus": [
+    {
+     "name": "Core i3-6100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude E7270",
+   "type": "Laptop",
+   "year": 2016,
+   "v": "none",
+   "slug": "dell-latitude-e7270",
+   "cpus": [
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude E7470",
+   "type": "Laptop",
+   "year": 2016,
+   "v": "none",
+   "slug": "dell-latitude-e7470",
+   "cpus": [
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 7040 Micro",
+   "type": "Mini PC",
+   "year": 2016,
+   "v": "none",
+   "slug": "dell-optiplex-7040-micro",
+   "cpus": [
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6700T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 820 G3",
+   "type": "Laptop",
+   "year": 2016,
+   "v": "none",
+   "slug": "hp-elitebook-820-g3",
+   "cpus": [
+    {
+     "name": "Core i5-6200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 840 G3",
+   "type": "Laptop",
+   "year": 2016,
+   "v": "none",
+   "slug": "hp-elitebook-840-g3",
+   "cpus": [
+    {
+     "name": "Core i5-6200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteDesk 800 G2 Mini",
+   "type": "Mini PC",
+   "year": 2016,
+   "v": "none",
+   "slug": "hp-elitedesk-800-g2-mini",
+   "cpus": [
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6700T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T460",
+   "type": "Laptop",
+   "year": 2016,
+   "v": "none",
+   "slug": "lenovo-thinkpad-t460",
+   "cpus": [
+    {
+     "name": "Core i5-6200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P2510-M",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "acer-travelmate-p2510-m",
+   "cpus": [
+    {
+     "name": "Core i3-7100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 3480",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-latitude-3480",
+   "cpus": [
+    {
+     "name": "Core i3-6006U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5480",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-latitude-5480",
+   "cpus": [
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5580",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-latitude-5580",
+   "cpus": [
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7280",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-latitude-7280",
+   "cpus": [
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7380",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-latitude-7380",
+   "cpus": [
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7480",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-latitude-7480",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 3050 Micro",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-optiplex-3050-micro",
+   "cpus": [
+    {
+     "name": "Core i3-7100T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 5050 Micro",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-optiplex-5050-micro",
+   "cpus": [
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 7050 Micro",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-optiplex-7050-micro",
+   "cpus": [
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 3520",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-precision-3520",
+   "cpus": [
+    {
+     "name": "Core i5-7300HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7440HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7820HQ",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 5520",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-precision-5520",
+   "cpus": [
+    {
+     "name": "Core i5-7300HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7820HQ",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 7520",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-precision-7520",
+   "cpus": [
+    {
+     "name": "Core i5-7440HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7820HQ",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3568",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "dell-vostro-3568",
+   "cpus": [
+    {
+     "name": "Core i3-6006U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-7100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Esprimo Q957",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "fujitsu-esprimo-q957",
+   "cpus": [
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U747",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "fujitsu-lifebook-u747",
+   "cpus": [
+    {
+     "name": "Core i3-7100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 820 G4",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-elitebook-820-g4",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 840 G4",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-elitebook-840-g4",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 850 G4",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-elitebook-850-g4",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook x360 1030 G2",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-elitebook-x360-1030-g2",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteDesk 800 G3 Mini",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-elitedesk-800-g3-mini",
+   "cpus": [
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 440 G5",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "some",
+   "slug": "hp-probook-440-g5",
+   "cpus": [
+    {
+     "name": "Core i3-7100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 450 G5",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "some",
+   "slug": "hp-probook-450-g5",
+   "cpus": [
+    {
+     "name": "Core i3-6006U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-7100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProDesk 400 G3 Mini",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-prodesk-400-g3-mini",
+   "cpus": [
+    {
+     "name": "Core i3-6100T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 14u G4",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-zbook-14u-g4",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 15 G4",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "hp-zbook-15-g4",
+   "cpus": [
+    {
+     "name": "Core i5-7300HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7440HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7820HQ",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkCentre M710q Tiny",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkcentre-m710q-tiny",
+   "cpus": [
+    {
+     "name": "Core i3-6100T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-7100T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkCentre M910q Tiny",
+   "type": "Mini PC",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkcentre-m910q-tiny",
+   "cpus": [
+    {
+     "name": "Core i5-6500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6700T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7500T",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700T",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L470",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkpad-l470",
+   "cpus": [
+    {
+     "name": "Core i3-6100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-7100U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T470",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkpad-t470",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T470p",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkpad-t470p",
+   "cpus": [
+    {
+     "name": "Core i5-7300HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7440HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7700HQ",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7820HQ",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T470s",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkpad-t470s",
+   "cpus": [
+    {
+     "name": "Core i5-6200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-6600U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T570",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkpad-t570",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X1 Carbon Gen 5",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkpad-x1-carbon-gen-5",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X270",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "lenovo-thinkpad-x270",
+   "cpus": [
+    {
+     "name": "Core i5-6200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-6300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Book 2",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "some",
+   "slug": "microsoft-surface-book-2",
+   "cpus": [
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Laptop (1st gen)",
+   "type": "Laptop",
+   "year": 2017,
+   "v": "none",
+   "slug": "microsoft-surface-laptop-1st-gen",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7660U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Pro (5th gen, 2017)",
+   "type": "Tablet",
+   "year": 2017,
+   "v": "none",
+   "slug": "microsoft-surface-pro-2017",
+   "cpus": [
+    {
+     "name": "Core m3-7Y30",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7660U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P2410-G2",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "acer-travelmate-p2410-g2",
+   "cpus": [
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P2510-G2",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "acer-travelmate-p2510-g2",
+   "cpus": [
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P614-51",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "acer-travelmate-p614-51",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 3490",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "dell-latitude-3490",
+   "cpus": [
+    {
+     "name": "Core i3-6006U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5490",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "dell-latitude-5490",
+   "cpus": [
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5590",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "dell-latitude-5590",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7290",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "dell-latitude-7290",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7390",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "dell-latitude-7390",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7490",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "dell-latitude-7490",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 3060 Micro",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "dell-optiplex-3060-micro",
+   "cpus": [
+    {
+     "name": "Core i3-8100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 5060 Micro",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "dell-optiplex-5060-micro",
+   "cpus": [
+    {
+     "name": "Core i3-8100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 7060 Micro",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "dell-optiplex-7060-micro",
+   "cpus": [
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 3530",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "dell-precision-3530",
+   "cpus": [
+    {
+     "name": "Core i5-8400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8850H",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 5530",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "dell-precision-5530",
+   "cpus": [
+    {
+     "name": "Core i5-8400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8850H",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 7530",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "dell-precision-7530",
+   "cpus": [
+    {
+     "name": "Core i5-8400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2176M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3578",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "dell-vostro-3578",
+   "cpus": [
+    {
+     "name": "Core i3-7020U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 5471",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "dell-vostro-5471",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Esprimo Q958",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "fujitsu-esprimo-q958",
+   "cpus": [
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E548",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "fujitsu-lifebook-e548",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E558",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "fujitsu-lifebook-e558",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U748",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u748",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U758",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "fujitsu-lifebook-u758",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U938",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u938",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 830 G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "hp-elitebook-830-g5",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7500U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i7-7600U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 840 G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "hp-elitebook-840-g5",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 850 G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "hp-elitebook-850-g5",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook x360 1030 G3",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "hp-elitebook-x360-1030-g3",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteDesk 800 G4 Mini",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "hp-elitedesk-800-g4-mini",
+   "cpus": [
+    {
+     "name": "Core i3-8100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 640 G4",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "hp-probook-640-g4",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 650 G4",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "hp-probook-650-g4",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProDesk 400 G4 Mini",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "hp-prodesk-400-g4-mini",
+   "cpus": [
+    {
+     "name": "Core i3-8100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProDesk 600 G4 Mini",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "hp-prodesk-600-g4-mini",
+   "cpus": [
+    {
+     "name": "Core i3-8100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 14u G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "hp-zbook-14u-g5",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 15 G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "hp-zbook-15-g5",
+   "cpus": [
+    {
+     "name": "Core i5-8300H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8850H",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 15u G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "hp-zbook-15u-g5",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 17 G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "hp-zbook-17-g5",
+   "cpus": [
+    {
+     "name": "Core i5-8300H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2176M",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2186M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook Studio G5",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "hp-zbook-studio-g5",
+   "cpus": [
+    {
+     "name": "Core i5-8300H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i9-8950HK",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2176M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkCentre M720q Tiny",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "lenovo-thinkcentre-m720q",
+   "cpus": [
+    {
+     "name": "Core i3-8100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8400T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8700T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkCentre M920q Tiny",
+   "type": "Mini PC",
+   "year": 2018,
+   "v": "all",
+   "slug": "lenovo-thinkcentre-m920q",
+   "cpus": [
+    {
+     "name": "Core i5-8500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8600T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8700T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad A485",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "none",
+   "slug": "lenovo-thinkpad-a485",
+   "cpus": [
+    {
+     "name": "Ryzen 3 PRO 2300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Ryzen 5 PRO 2500U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Ryzen 7 PRO 2700U",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad E480",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-e480",
+   "cpus": [
+    {
+     "name": "Core i3-7020U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad E580",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-e580",
+   "cpus": [
+    {
+     "name": "Core i3-7020U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L380",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-l380",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L480",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-l480",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L580",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-l580",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad P52",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "lenovo-thinkpad-p52",
+   "cpus": [
+    {
+     "name": "Core i5-8400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2176M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T480",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-t480",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T480s",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-t480s",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T580",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-t580",
+   "cpus": [
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X1 Carbon Gen 6",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-x1-carbon-gen-6",
+   "cpus": [
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X1 Yoga Gen 3",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "lenovo-thinkpad-x1-yoga-gen-3",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X280",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "some",
+   "slug": "lenovo-thinkpad-x280",
+   "cpus": [
+    {
+     "name": "Core i3-7130U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7200U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i5-7300U",
+     "ok": false,
+     "st": "bad"
+    },
+    {
+     "name": "Core i3-8130U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8350U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8550U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Go",
+   "type": "Tablet",
+   "year": 2018,
+   "v": "none",
+   "slug": "microsoft-surface-go",
+   "cpus": [
+    {
+     "name": "Pentium Gold 4415Y",
+     "ok": false,
+     "st": "bad"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Laptop 2",
+   "type": "Laptop",
+   "year": 2018,
+   "v": "all",
+   "slug": "microsoft-surface-laptop-2",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Pro 6",
+   "type": "Tablet",
+   "year": 2018,
+   "v": "all",
+   "slug": "microsoft-surface-pro-6",
+   "cpus": [
+    {
+     "name": "Core i5-8250U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8650U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P215-51",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "acer-travelmate-p215-51",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate X514-51",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "acer-travelmate-x514-51",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 3400",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-latitude-3400",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 3500",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-latitude-3500",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5300",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-latitude-5300",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5400",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-latitude-5400",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5500",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-latitude-5500",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7300",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-latitude-7300",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7400",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-latitude-7400",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 3070 Micro",
+   "type": "Mini PC",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-optiplex-3070-micro",
+   "cpus": [
+    {
+     "name": "Core i3-9100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 5070 Micro",
+   "type": "Mini PC",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-optiplex-5070-micro",
+   "cpus": [
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 7070 Micro",
+   "type": "Mini PC",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-optiplex-7070-micro",
+   "cpus": [
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 3541",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-precision-3541",
+   "cpus": [
+    {
+     "name": "Core i5-9300H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-9400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2276M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 5540",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-precision-5540",
+   "cpus": [
+    {
+     "name": "Core i5-9400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i9-9880H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2276M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 7540",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-precision-7540",
+   "cpus": [
+    {
+     "name": "Core i5-9400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i9-9880H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2276M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3580",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-vostro-3580",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3590",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-vostro-3590",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 5490",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-vostro-5490",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 5590",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "dell-vostro-5590",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E549",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "fujitsu-lifebook-e549",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E559",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "fujitsu-lifebook-e559",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U749",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u749",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U759",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u759",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U939",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u939",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 830 G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-elitebook-830-g6",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 840 G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-elitebook-840-g6",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 850 G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-elitebook-850-g6",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteDesk 800 G5 Mini",
+   "type": "Mini PC",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-elitedesk-800-g5-mini",
+   "cpus": [
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 440 G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-probook-440-g6",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 450 G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-probook-450-g6",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 640 G5",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-probook-640-g5",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProDesk 400 G5 Mini",
+   "type": "Mini PC",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-prodesk-400-g5-mini",
+   "cpus": [
+    {
+     "name": "Core i3-9100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProDesk 600 G5 Mini",
+   "type": "Mini PC",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-prodesk-600-g5-mini",
+   "cpus": [
+    {
+     "name": "Core i5-9500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 14u G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-zbook-14u-g6",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 15 G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-zbook-15-g6",
+   "cpus": [
+    {
+     "name": "Core i5-9300H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-9400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-9850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i9-9880H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon E-2286M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook 15u G6",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "hp-zbook-15u-g6",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkCentre M75q-1 Tiny",
+   "type": "Mini PC",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkcentre-m75q-1-tiny",
+   "cpus": [
+    {
+     "name": "Ryzen 3 PRO 3200GE",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 5 PRO 3400GE",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad E490",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-e490",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L490",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-l490",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L590",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-l590",
+   "cpus": [
+    {
+     "name": "Core i3-8145U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T490",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t490",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T490s",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t490s",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T495",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t495",
+   "cpus": [
+    {
+     "name": "Ryzen 5 PRO 3500U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 7 PRO 3700U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T590",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t590",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X1 Carbon Gen 7",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-x1-carbon-gen-7",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X390",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "lenovo-thinkpad-x390",
+   "cpus": [
+    {
+     "name": "Core i5-8265U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-8365U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8565U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-8665U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Laptop 3",
+   "type": "Laptop",
+   "year": 2019,
+   "v": "all",
+   "slug": "microsoft-surface-laptop-3",
+   "cpus": [
+    {
+     "name": "Core i5-1035G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1065G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 5 3580U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 7 3780U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Pro 7",
+   "type": "Tablet",
+   "year": 2019,
+   "v": "all",
+   "slug": "microsoft-surface-pro-7",
+   "cpus": [
+    {
+     "name": "Core i3-1005G1",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1035G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1065G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P214-52",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "acer-travelmate-p214-52",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P215-52",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "acer-travelmate-p215-52",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook B9450",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "asus-expertbook-b9450",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook P2451",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "asus-expertbook-p2451",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 3510",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-latitude-3510",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5310",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-latitude-5310",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5410",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-latitude-5410",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5510",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-latitude-5510",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7310",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-latitude-7310",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7410",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-latitude-7410",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 3080 Micro",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-optiplex-3080-micro",
+   "cpus": [
+    {
+     "name": "Core i3-10100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "OptiPlex 7080 Micro",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-optiplex-7080-micro",
+   "cpus": [
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 3551",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-precision-3551",
+   "cpus": [
+    {
+     "name": "Core i5-10300H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon W-10855M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 5550",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-precision-5550",
+   "cpus": [
+    {
+     "name": "Core i5-10400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10875H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon W-10855M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3400",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-vostro-3400",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3500",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-vostro-3500",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 5402",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "dell-vostro-5402",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Esprimo Q7010",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "fujitsu-esprimo-q7010",
+   "cpus": [
+    {
+     "name": "Core i3-10100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E5410",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "fujitsu-lifebook-e5410",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E5510",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "fujitsu-lifebook-e5510",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U7410",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u7410",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U7510",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u7510",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U9310",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u9310",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 830 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-elitebook-830-g7",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 840 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-elitebook-840-g7",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 850 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-elitebook-850-g7",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteDesk 800 G6 Mini",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-elitedesk-800-g6-mini",
+   "cpus": [
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 440 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-probook-440-g7",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 450 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-probook-450-g7",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProDesk 400 G6 Mini",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-prodesk-400-g6-mini",
+   "cpus": [
+    {
+     "name": "Core i3-10100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProDesk 600 G6 Mini",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-prodesk-600-g6-mini",
+   "cpus": [
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook Firefly 14 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-zbook-firefly-14-g7",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10810U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook Firefly 15 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-zbook-firefly-15-g7",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10810U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook Fury 15 G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-zbook-fury-15-g7",
+   "cpus": [
+    {
+     "name": "Core i5-10400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i9-10885H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Xeon W-10855M",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook Power G7",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "hp-zbook-power-g7",
+   "cpus": [
+    {
+     "name": "Core i5-10300H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10400H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10750H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10850H",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i9-10885H",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkCentre M70q Gen 1 Tiny",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkcentre-m70q-gen-1-tiny",
+   "cpus": [
+    {
+     "name": "Core i3-10100T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10400T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkCentre M90q Gen 1 Tiny",
+   "type": "Mini PC",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkcentre-m90q-gen-1-tiny",
+   "cpus": [
+    {
+     "name": "Core i5-10500T",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10700T",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad E14 Gen 1",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-e14-gen-1",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad E14 Gen 2 (Intel)",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-e14-gen-2-intel",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L14 Gen 1 (Intel)",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-l14-gen-1-intel",
+   "cpus": [
+    {
+     "name": "Core i3-10110U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T14 Gen 1 (AMD)",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t14-gen-1-amd",
+   "cpus": [
+    {
+     "name": "Ryzen 5 PRO 4650U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 7 PRO 4750U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T14 Gen 1 (Intel)",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t14-gen-1-intel",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T14s Gen 1 (Intel)",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t14s-gen-1-intel",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T15 Gen 1",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t15-gen-1",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X1 Carbon Gen 8",
+   "type": "Laptop",
+   "year": 2020,
+   "v": "all",
+   "slug": "lenovo-thinkpad-x1-carbon-gen-8",
+   "cpus": [
+    {
+     "name": "Core i5-10210U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-10310U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10510U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-10610U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Go 2",
+   "type": "Tablet",
+   "year": 2020,
+   "v": "all",
+   "slug": "microsoft-surface-go-2",
+   "cpus": [
+    {
+     "name": "Pentium Gold 4425Y",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core m3-8100Y",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P214-41",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "acer-travelmate-p214-41",
+   "cpus": [
+    {
+     "name": "Ryzen 3 PRO 5450U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 5 PRO 5650U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 7 PRO 5850U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P214-53",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "acer-travelmate-p214-53",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Acer",
+   "name": "TravelMate P215-53",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "acer-travelmate-p215-53",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook B1400",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "asus-expertbook-b1400",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook B1500",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "asus-expertbook-b1500",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook B5302",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "asus-expertbook-b5302",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook B9400",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "asus-expertbook-b9400",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 3520",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "dell-latitude-3520",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5420",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "dell-latitude-5420",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5520",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "dell-latitude-5520",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7320",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "dell-latitude-7320",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7420",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "dell-latitude-7420",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Precision 3560",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "dell-precision-3560",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3510",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "dell-vostro-3510",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E5411",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "fujitsu-lifebook-e5411",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook E5511",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "fujitsu-lifebook-e5511",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U7311",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u7311",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U7411",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u7411",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U7511",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u7511",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 830 G8",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "hp-elitebook-830-g8",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 840 G8",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "hp-elitebook-840-g8",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 440 G8",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "hp-probook-440-g8",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ProBook 450 G8",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "hp-probook-450-g8",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook Firefly 14 G8",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "hp-zbook-firefly-14-g8",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "ZBook Firefly 15 G8",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "hp-zbook-firefly-15-g8",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad L14 Gen 2 (Intel)",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "lenovo-thinkpad-l14-gen-2-intel",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T14 Gen 2 (AMD)",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t14-gen-2-amd",
+   "cpus": [
+    {
+     "name": "Ryzen 5 PRO 5650U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Ryzen 7 PRO 5850U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad T14 Gen 2 (Intel)",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "lenovo-thinkpad-t14-gen-2-intel",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "ThinkPad X1 Carbon Gen 9",
+   "type": "Laptop",
+   "year": 2021,
+   "v": "all",
+   "slug": "lenovo-thinkpad-x1-carbon-gen-9",
+   "cpus": [
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1145G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1185G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Microsoft",
+   "name": "Surface Pro 7+",
+   "type": "Tablet",
+   "year": 2021,
+   "v": "all",
+   "slug": "microsoft-surface-pro-7-plus",
+   "cpus": [
+    {
+     "name": "Core i3-1115G4",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1135G7",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1165G7",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook B1502",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "asus-expertbook-b1502",
+   "cpus": [
+    {
+     "name": "Core i3-1215U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1235U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1255U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
+   "name": "ExpertBook B7402",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "asus-expertbook-b7402",
+   "cpus": [
+    {
+     "name": "Core i5-1240P",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1260P",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5430",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "dell-latitude-5430",
+   "cpus": [
+    {
+     "name": "Core i5-1235U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1245U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1265U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 7430",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "dell-latitude-7430",
+   "cpus": [
+    {
+     "name": "Core i5-1245U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1265U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Vostro 3520",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "dell-vostro-3520",
+   "cpus": [
+    {
+     "name": "Core i3-1215U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1235U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1255U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U7412",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u7412",
+   "cpus": [
+    {
+     "name": "Core i5-1235U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1245U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1255U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1265U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Fujitsu",
+   "name": "Lifebook U7512",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "fujitsu-lifebook-u7512",
+   "cpus": [
+    {
+     "name": "Core i5-1235U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1245U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1255U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1265U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "HP",
+   "name": "EliteBook 840 G9",
+   "type": "Laptop",
+   "year": 2022,
+   "v": "all",
+   "slug": "hp-elitebook-840-g9",
+   "cpus": [
+    {
+     "name": "Core i5-1235U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1245U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1255U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1265U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  },
+  {
+   "brand": "Dell",
+   "name": "Latitude 5440",
+   "type": "Laptop",
+   "year": 2023,
+   "v": "all",
+   "slug": "dell-latitude-5440",
+   "cpus": [
+    {
+     "name": "Core i5-1335U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i5-1345U",
+     "ok": true,
+     "st": "ok"
+    },
+    {
+     "name": "Core i7-1365U",
+     "ok": true,
+     "st": "ok"
+    }
+   ]
+  }
+ ]
+}
